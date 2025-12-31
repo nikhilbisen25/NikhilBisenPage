@@ -15,187 +15,227 @@
     />
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body class="antialiased">
-    <!-- POV Viewport -->
+  <body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="brand">Nikhil Bisen</div>
+        <div class="nav-links">
+            <a href="#hero">Home</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Featured Work</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- POV BACKGROUND -->
     <div class="pov-viewport" id="povViewport">
-      <!-- Defaults to screen1.png, requires 'screens' folder with screen1.png to screen36.png -->
-      <img
-        id="povImage"
-        src="screens/screen1.png"
-        alt="POV View"
-        class="pov-image"
-        onerror="this.onerror=null; this.src='https://placehold.co/1920x1080/021a15/FFF?text=Bisen+Enterprise+POV';"
-      />
+        <img id="povImage" src="screens/screen1.png" alt="Background" class="pov-image" onerror="this.onerror=null; this.src='https://placehold.co/1920x1080/021a15/FFF?text=Nikhil+Bisen+Portfolio';">
     </div>
 
-    <!-- Main Content Layer -->
-    <section
-      class="relative w-full min-h-screen flex flex-col items-center justify-start pt-16 pb-20 px-4 sm:px-6 lg:px-8"
-    >
-      <div class="text-center max-w-4xl mx-auto z-10 mb-12 text-overlay">
-        <p
-          class="text-emerald-400 font-medium tracking-wider text-sm uppercase mb-4 opacity-90 drop-shadow-md"
-        >
-          Bisen Enterprise Portfolio
-        </p>
-        <h1
-          class="text-4xl md:text-6xl font-normal leading-tight mb-6 drop-shadow-lg"
-        >
-          Mobile-First. Dynamic State. Visual Polish.
-        </h1>
-      </div>
-
-      <div
-        class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl w-full z-20 mb-8 pointer-events-none text-overlay"
-      >
-        <div class="flex flex-col items-start p-4 group pointer-events-auto">
-          <div
-            class="step-icon group-hover:bg-emerald-500/20 transition-colors"
-          >
-            <i class="fas fa-mobile-alt text-emerald-300 text-sm"></i>
-          </div>
-          <h2 class="text-2xl mb-3 serif-font drop-shadow-md">
-            Advanced Mobile-First UX
-          </h2>
-          <p class="text-gray-200 text-sm leading-relaxed drop-shadow-sm">
-            Designed sliding sidebars, sticky navs, and implemented "Scroll
-            Restoration" for a seamless, app-like user journey.
-          </p>
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-wrapper">
+        <div class="hero-content">
+            <h1 class="hero-title">Hello, I'm <span class="highlight">Nikhil Bisen</span></h1>
+            <h2 class="text-2xl text-emerald-400 mb-4 font-light">Senior Software Engineer | Full-Stack | AI Automation</h2>
+            <p class="hero-desc">
+                4.5+ years building scalable, production-grade systems using React, Node.js, and Python. 
+                Expert in cloud-native architecture, backend performance, and AI-driven pipelines.
+            </p>
+            <div>
+                <a href="#experience" class="btn btn-primary">View Experience</a>
+                <a href="#projects" class="btn btn-outline">My Projects</a>
+            </div>
         </div>
 
-        <div class="flex flex-col items-start p-4 group pointer-events-auto">
-          <div
-            class="step-icon group-hover:bg-emerald-500/20 transition-colors"
-          >
-            <i class="fas fa-network-wired text-emerald-300 text-sm"></i>
-          </div>
-          <h2 class="text-2xl mb-3 serif-font drop-shadow-md">
-            Complex State Management
-          </h2>
-          <p class="text-gray-200 text-sm leading-relaxed drop-shadow-sm">
-            Built dynamic Cart & Wishlist systems using Redux Toolkit. Real-time
-            price calculations without page reloads.
-          </p>
+        <!-- INTERACTIVE WHEEL -->
+        <div class="orbit-section" id="orbitSection">
+            <div class="ecosystem-container">
+                <div class="frog-orbit-wrapper"><div class="frog-actor"><div class="frog-icon"><i class="fas fa-frog"></i></div></div></div>
+                <div class="flies-swarm"><div class="fly fly-1"></div><div class="fly fly-2"></div></div>
+            </div>
+
+            <div class="wheel-container" id="wheel">
+                <svg class="sectors-svg" id="sectorsSvg" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg"></svg>
+                <div class="orbit-ring ring-1"></div><div class="orbit-ring ring-2"></div><div class="orbit-ring ring-3"></div>
+                <div class="wheel-spoke" style="transform: rotate(0deg)"></div><div class="wheel-spoke" style="transform: rotate(60deg)"></div>
+                <div class="wheel-spoke" style="transform: rotate(120deg)"></div><div class="wheel-spoke" style="transform: rotate(180deg)"></div><div class="wheel-spoke" style="transform: rotate(240deg)"></div><div class="wheel-spoke" style="transform: rotate(300deg)"></div>
+
+                <!-- Mapped to Core Skills -->
+                <div class="tech-bubble-wrapper" style="transform: rotate(0deg) translate(250px) rotate(0deg)">
+                    <div class="tech-bubble bubble-lg" title="React.js"><i class="fab fa-react"></i></div>
+                </div>
+                <div class="tech-bubble-wrapper" style="transform: rotate(60deg) translate(160px) rotate(-60deg)">
+                    <div class="tech-bubble bubble-md" title="Node.js"><i class="fab fa-node-js"></i></div>
+                </div>
+                <div class="tech-bubble-wrapper" style="transform: rotate(120deg) translate(250px) rotate(-120deg)">
+                    <div class="tech-bubble bubble-lg" title="Python / AI"><i class="fab fa-python"></i></div>
+                </div>
+                <div class="tech-bubble-wrapper" style="transform: rotate(180deg) translate(300px) rotate(-180deg)">
+                    <div class="tech-bubble bubble-sm" title="Cloud / GCP"><i class="fas fa-cloud"></i></div>
+                </div>
+                <div class="tech-bubble-wrapper" style="transform: rotate(240deg) translate(200px) rotate(-240deg)">
+                    <div class="tech-bubble bubble-md" title="Database"><i class="fas fa-database"></i></div>
+                </div>
+                <div class="tech-bubble-wrapper" style="transform: rotate(300deg) translate(280px) rotate(-300deg)">
+                    <div class="tech-bubble bubble-sm" title="DevOps"><i class="fas fa-cogs"></i></div>
+                </div>
+            </div>
+
+            <div class="core-container">
+                <div class="core-bubble" id="coreBubble">
+                    <div class="core-text-layer">
+                        NIKHIL BISEN ENGINEER FULLSTACK MERN PYTHON AI GCP REDIS NODEJS REACT MONGODB NIKHIL BISEN ENGINEER
+                    </div>
+                    <div class="core-dot"></div>
+                </div>
+            </div>
         </div>
-
-        <div class="flex flex-col items-start p-4 group pointer-events-auto">
-          <div
-            class="step-icon group-hover:bg-emerald-500/20 transition-colors"
-          >
-            <i class="fas fa-layer-group text-emerald-300 text-sm"></i>
-          </div>
-          <h2 class="text-2xl mb-3 serif-font drop-shadow-md">
-            Modern Interactive UI
-          </h2>
-          <p class="text-gray-200 text-sm leading-relaxed drop-shadow-sm">
-            Smart search popups with filtering, custom checkout flows, and fully
-            responsive Dark/Light mode theming.
-          </p>
-        </div>
-      </div>
-
-      <!-- Interactive Wheel Section -->
-      <div class="orbit-section" id="orbitSection">
-        <div class="wheel-container" id="wheel">
-          <!-- SVG Sectors Layer -->
-          <svg
-            class="sectors-svg"
-            id="sectorsSvg"
-            viewBox="0 0 800 800"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <!-- JS Injected -->
-          </svg>
-
-          <!-- Rings -->
-          <div class="orbit-ring ring-1"></div>
-          <div class="orbit-ring ring-2"></div>
-          <div class="orbit-ring ring-3"></div>
-
-          <!-- Spokes -->
-          <div class="wheel-spoke" style="transform: rotate(0deg)"></div>
-          <div class="wheel-spoke" style="transform: rotate(60deg)"></div>
-          <div class="wheel-spoke" style="transform: rotate(120deg)"></div>
-          <div class="wheel-spoke" style="transform: rotate(180deg)"></div>
-          <div class="wheel-spoke" style="transform: rotate(240deg)"></div>
-          <div class="wheel-spoke" style="transform: rotate(300deg)"></div>
-
-          <!-- Tech Bubbles -->
-          <div
-            class="tech-bubble-wrapper"
-            style="transform: rotate(0deg) translate(250px) rotate(0deg)"
-          >
-            <div class="tech-bubble bubble-lg" title="Redux Toolkit">
-              <i class="fab fa-react"></i>
-            </div>
-          </div>
-          <div
-            class="tech-bubble-wrapper"
-            style="transform: rotate(60deg) translate(160px) rotate(-60deg)"
-          >
-            <div class="tech-bubble bubble-md" title="Mobile First UX">
-              <i class="fas fa-mobile-screen-button"></i>
-            </div>
-          </div>
-          <div
-            class="tech-bubble-wrapper"
-            style="transform: rotate(120deg) translate(250px) rotate(-120deg)"
-          >
-            <div class="tech-bubble bubble-lg" title="Dynamic Cart">
-              <i class="fas fa-shopping-cart"></i>
-            </div>
-          </div>
-          <div
-            class="tech-bubble-wrapper"
-            style="transform: rotate(180deg) translate(300px) rotate(-180deg)"
-          >
-            <div class="tech-bubble bubble-sm" title="Smart Search">
-              <i class="fas fa-search"></i>
-            </div>
-          </div>
-          <div
-            class="tech-bubble-wrapper"
-            style="transform: rotate(240deg) translate(200px) rotate(-240deg)"
-          >
-            <div class="tech-bubble bubble-md" title="Dark Mode">
-              <i class="fas fa-moon"></i>
-            </div>
-          </div>
-          <div
-            class="tech-bubble-wrapper"
-            style="transform: rotate(300deg) translate(280px) rotate(-300deg)"
-          >
-            <div class="tech-bubble bubble-sm" title="Secure Auth">
-              <i class="fas fa-shield-alt"></i>
-            </div>
-          </div>
-        </div>
-
-        <!-- Static Core -->
-        <div class="core-container">
-          <div class="core-bubble" id="coreBubble">
-            <div class="core-dot"></div>
-          </div>
-        </div>
-      </div>
-
-      <div
-        class="guarantee-card rounded-2xl p-8 max-w-2xl w-full mx-auto -mt-32 text-center"
-      >
-        <div
-          class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-white p-3 rounded-full shadow-lg text-emerald-700"
-        >
-          <i class="fas fa-check-circle text-2xl"></i>
-        </div>
-        <h3 class="text-2xl font-serif font-medium mb-3 mt-2 text-emerald-900">
-          Project Assurance
-        </h3>
-        <p class="text-emerald-800/80 text-sm leading-relaxed max-w-md mx-auto">
-          I deliver fully responsive, performant code that adapts seamlessly
-          from large desktops to small mobile screens.
-        </p>
-      </div>
     </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience">
+        <div class="container">
+            <h2 class="section-title">Professional Experience</h2>
+            <p class="section-subtitle">A track record of delivering high-performance, scalable solutions for global clients.</p>
+            
+            <div class="experience-timeline">
+                <div class="exp-item">
+                    <div class="exp-card">
+                        <h3 class="exp-role">Senior Software Engineer</h3>
+                        <div class="exp-company">Cybage Software (Client: Fortune-500 Tech Co)</div>
+                        <span class="exp-date">July 2021 – Present</span>
+                        <ul class="exp-list">
+                            <li>Led <strong>frontend architecture</strong> for internal analytics dashboards used by global browser engineering teams, improving usability by ~20%.</li>
+                            <li>Built scalable <strong>cloud-native applications</strong> using React.js, Node.js, and Google Cloud Platform (App Engine).</li>
+                            <li>Optimized <strong>CI/CD pipelines (Kokoro)</strong>, automating build/test workflows and reducing release effort by 25%.</li>
+                            <li>Enforced <strong>Test-Driven Development (TDD)</strong> using Jest, Karma, and PyTest for near-complete test coverage.</li>
+                            <li>Collaborated with cross-functional teams to translate complex requirements into modular, reusable components.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Work</h2>
+            <div class="cards-grid">
+                
+                <!-- Bisen Enterprise (From Resume) -->
+                <div class="project-card" style="border-color: var(--energy-color);">
+                    <h3>Bisen Enterprise Platform</h3>
+                    <div class="tech-stack-inline">React • Node.js • YOLOv8 • Redis • Python</div>
+                    <p>
+                        A scalable E-Commerce platform with AI-driven automation. 
+                        Built a Python pipeline to ingest corrupted catalogs, used <strong>YOLOv8</strong> for product image detection, 
+                        and implemented <strong>Redis caching</strong> to reduce API latency to <20ms.
+                    </p>
+                    <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+                        <a href="https://github.com/nikhilvikram/BisenEnterprise" target="_blank" class="btn btn-outline" style="text-align:center; font-size: 0.9rem; padding: 10px 20px;">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="https://bisenenterprise.com/" target="_blank" class="btn btn-primary" style="text-align:center; font-size: 0.9rem; padding: 10px 20px;">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h3>Chrome Analytics Dashboards</h3>
+                    <div class="tech-stack-inline">React • Node.js • GCP • D3.js</div>
+                    <p>
+                        Led full-stack development for high-traffic internal dashboards. Integrated multiple backend APIs 
+                        and improved data visualization performance for global engineering teams.
+                    </p>
+                </div>
+
+                <div class="project-card">
+                    <h3>Secure Password Manager</h3>
+                    <div class="tech-stack-inline">Angular-like • GCP • Security</div>
+                    <p>
+                        Contributed to a Google Open Source project. Implemented secure authentication, RBAC, 
+                        and encrypted storage following strict security standards.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT / EDUCATION -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About & Education</h2>
+            <div class="exp-card" style="display: flex; gap: 40px; align-items: center; flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 300px;">
+                    <p class="lead" style="color:white">
+                        I am a Senior Software Engineer focused on backend performance, system design, and automation.
+                        I thrive in building cloud-native enterprise applications and exploring AI-driven pipelines.
+                    </p>
+                    <div style="margin-top: 20px;">
+                        <h4 style="color: var(--energy-color); margin-bottom: 10px;">Education</h4>
+                        <ul style="list-style: none; padding: 0; color: #94a3b8;">
+                            <li style="margin-bottom: 8px;">🎓 <strong>PG Diploma — Advanced Computing</strong><br>C-DAC, Pune</li>
+                            <li>🎓 <strong>Bachelor of Engineering</strong><br>Ramdeobaba College of Engineering, Nagpur</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Core Skills Tags -->
+                <div style="flex: 1; min-width: 300px;">
+                    <h4 style="color: white; margin-bottom: 15px;">Technical Arsenal</h4>
+                    <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                        <span style="background:rgba(255,255,255,0.1); padding:6px 12px; border-radius:6px; color:#a3e635;">React.js</span>
+                        <span style="background:rgba(255,255,255,0.1); padding:6px 12px; border-radius:6px; color:#a3e635;">Node.js / Express</span>
+                        <span style="background:rgba(255,255,255,0.1); padding:6px 12px; border-radius:6px; color:#a3e635;">Python</span>
+                        <span style="background:rgba(255,255,255,0.1); padding:6px 12px; border-radius:6px; color:#a3e635;">MongoDB / Redis</span>
+                        <span style="background:rgba(255,255,255,0.1); padding:6px 12px; border-radius:6px; color:#a3e635;">GCP / App Engine</span>
+                        <span style="background:rgba(255,255,255,0.1); padding:6px 12px; border-radius:6px; color:#a3e635;">Docker / CI/CD</span>
+                        <span style="background:rgba(255,255,255,0.1); padding:6px 12px; border-radius:6px; color:#a3e635;">YOLOv8 / OpenCV</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-wrapper">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-grid">
+                <form id="contactForm" class="exp-card">
+                    <input type="text" name="name" placeholder="Your Name" class="glass-input" required>
+                    <input type="email" name="email" placeholder="Your Email" class="glass-input" required>
+                    <textarea name="message" rows="5" placeholder="Your Message" class="glass-input" required></textarea>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+
+                <div class="exp-card">
+                    <div style="margin-bottom: 20px; color: #cbd5e1; display:flex; align-items:center; gap:12px;">
+                        <i class="fas fa-envelope" style="color:var(--energy-color)"></i> nikhilbisen25@gmail.com
+                    </div>
+                    <div style="margin-bottom: 20px; color: #cbd5e1; display:flex; align-items:center; gap:12px;">
+                        <i class="fas fa-phone" style="color:var(--energy-color)"></i> +91 9767853662
+                    </div>
+                    <div style="margin-bottom: 20px; color: #cbd5e1; display:flex; align-items:center; gap:12px;">
+                        <i class="fab fa-linkedin" style="color:var(--energy-color)"></i> 
+                        <a href="https://linkedin.com/in/nikhil-bisen-4a2b17169" target="_blank" style="color:white; text-decoration:underline;">LinkedIn Profile</a>
+                    </div>
+                    <div style="color: #cbd5e1; display:flex; align-items:center; gap:12px;">
+                        <i class="fab fa-github" style="color:var(--energy-color)"></i> 
+                        <a href="https://github.com/nikhilvikram" target="_blank" style="color:white; text-decoration:underline;">GitHub Profile</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="background:#010f0c; padding:40px 0; text-align:center; color:#64748b; border-top:1px solid rgba(255,255,255,0.1);">
+        <p>&copy; 2025 Nikhil Bisen. Built with Cloud Native Tech.</p>
+    </footer>
     <script src="script.js"></script>
   </body>
 </html>
