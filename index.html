@@ -1,241 +1,166 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Integration Landing Page - POV Interactive</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nikhil Bisen | Software Engineer, Java Full Stack</title>
+<meta name="description" content="Nikhil Bisen: Software Engineer with 5 years building Java 17/21, Spring Boot microservices and React.js applications. Immediate joiner, Pune / Remote.">
+<meta property="og:title" content="Nikhil Bisen | Software Engineer, Java Full Stack">
+<meta property="og:description" content="5 years of Java, Spring Boot, Microservices and React.js. Immediate joiner (LWD 7 Jan 2027). Pune / Remote.">
+<meta property="og:type" content="website">
+<style>
+  :root{--bg:#0d1b2a;--panel:#13263b;--line:#24405e;--ink:#e8eef5;--muted:#9fb3c8;--accent:#5fb3ff;--ok:#7fe0a4}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+  a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+  nav{position:sticky;top:0;background:rgba(13,27,42,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:5}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+  nav b{letter-spacing:.5px} nav .links a{color:var(--muted);margin-left:20px;font-size:15px}
+  header{padding:84px 0 56px}
+  h1{font-size:44px;line-height:1.15;margin:0 0 10px}
+  .role{font-size:21px;color:var(--accent);font-weight:600;margin:0 0 18px}
+  .lead{max-width:720px;color:var(--muted);font-size:18px;margin:0 0 22px}
+  .avail{display:inline-block;border:1px solid var(--ok);color:var(--ok);border-radius:20px;padding:5px 14px;font-size:14px;font-weight:600}
+  .cta{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+  .btn{border:1px solid var(--accent);border-radius:8px;padding:9px 18px;font-weight:600}
+  .btn.solid{background:var(--accent);color:#06121f}
+  section{padding:46px 0;border-top:1px solid var(--line)}
+  h2{font-size:26px;margin:0 0 22px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+  .card h3{margin:0 0 4px;font-size:18px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+  .tag{font-size:12.5px;border:1px solid var(--line);border-radius:12px;padding:2px 9px;color:var(--muted)}
+  .card ul{margin:8px 0 12px;padding-left:18px;color:var(--muted);font-size:15px}
+  .meta{color:var(--muted);font-size:14px}
+  .job{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+  .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+  .skills div b{display:block;color:var(--ink);margin-bottom:4px}
+  .skills div{color:var(--muted);font-size:15px}
+  footer{padding:30px 0 50px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+  @media(max-width:640px){h1{font-size:34px} nav .links{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Nikhil Bisen</b><div class="links"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
 
-    <!-- NAVBAR -->
-    <nav class="navbar">
-        <div class="brand">Nikhil Bisen</div>
-        <div class="nav-links">
-            <a href="#hero">Home</a>
-            <a href="#experience">Experience</a>
-            <a href="#projects">Featured Work</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
-        </div>
-    </nav>
+<header><div class="wrap">
+  <h1>Hi, I'm Nikhil Bisen.</h1>
+  <p class="role">Software Engineer &middot; Java Full Stack</p>
+  <p class="lead">I build full-stack applications with Java 17/21, Spring Boot and React.js. For 5 years I've worked on a Fortune-500 technology client's browser-analytics platform at Cybage Software, Pune: microservices, secure REST APIs, the data layer and the dashboards on top.</p>
+  <span class="avail">Immediate joiner &middot; LWD 7 Jan 2027 &middot; Pune / Remote</span>
+  <div class="cta">
+    <a class="btn solid" href="https://www.linkedin.com/in/nikhil-bisen-4a2b17169">LinkedIn</a>
+    <a class="btn" href="https://github.com/nikhilbisen25">GitHub</a>
+    <a class="btn" href="#projects">See projects</a>
+  </div>
+</div></header>
 
-    <!-- POV BACKGROUND -->
-    <div class="pov-viewport" id="povViewport">
-        <img id="povImage" src="screens/screen1.png" alt="Background" class="pov-image" onerror="this.onerror=null; this.src='https://placehold.co/1920x1080/021a15/FFF?text=Nikhil+Bisen+Portfolio';">
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="card">
+    <div class="job"><h3>Software Engineer, Cybage Software Pvt. Ltd.</h3><span class="meta">Jul 2021 &ndash; Present &middot; Pune</span></div>
+    <div class="meta">Client: Fortune-500 technology company (Browser &amp; Search division)</div>
+    <ul>
+      <li>Designed and delivered Java (Spring Boot) microservices exposing secure REST APIs for high-volume browser-analytics workloads.</li>
+      <li>Implemented Spring Security with OAuth2/JWT: token issuance, refresh flows and role-based access control.</li>
+      <li>Optimised read-heavy APIs with Spring Data JPA custom JPQL/native queries and a Redis cache-aside layer; fixed Hibernate N+1 and lazy-loading issues on PostgreSQL and MySQL.</li>
+      <li>Built and maintained React.js + Redux Toolkit analytics dashboards.</li>
+      <li>Unit and integration tests with JUnit 5 and Mockito in a TDD workflow; GitHub Actions build and release pipelines across AWS (EC2, S3, Lambda) and GCP.</li>
+      <li>Service design reviews, peer code reviews and Agile/Scrum delivery with DevOps, QA and Product.</li>
+    </ul>
+    <div class="tags"><span class="tag">Java 17/21</span><span class="tag">Spring Boot</span><span class="tag">Spring Security</span><span class="tag">JPA/Hibernate</span><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">Redis</span><span class="tag">React.js</span><span class="tag">AWS</span><span class="tag">GCP</span></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Personal projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Task Manager: polyglot microservices</h3>
+      <div class="tags"><span class="tag">Spring Boot</span><span class="tag">Spring Security</span><span class="tag">FastAPI</span><span class="tag">React + Vite</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span><span class="tag">AWS</span><span class="tag">GitHub Actions</span></div>
+      <ul>
+        <li>Spring Boot task service plus a FastAPI auth service, sharing only a JWT contract. The task service verifies tokens locally as an OAuth2 resource server.</li>
+        <li>Database per service, with Flyway and Alembic migrations and RFC 9457 error responses.</li>
+        <li>Tests: @WebMvcTest, Mockito and a cross-language JWT contract test. CI/CD deploys to CloudFront + S3, EC2 and RDS.</li>
+      </ul>
+      <a href="https://github.com/nikhilbisen25/TaskManager">Code &rarr;</a>
     </div>
+    <div class="card">
+      <h3>Spring Boot Microservices Platform</h3>
+      <div class="tags"><span class="tag">Spring Boot</span><span class="tag">Spring Cloud</span><span class="tag">Eureka</span><span class="tag">WebClient</span><span class="tag">JPA</span><span class="tag">PostgreSQL</span><span class="tag">Docker Compose</span></div>
+      <ul>
+        <li>Order and inventory services registered with a Eureka discovery server; the order service calls inventory through WebClient.</li>
+        <li>Database per service on PostgreSQL. The Docker Compose stack also brings up Kafka and Zookeeper for event-driven work.</li>
+      </ul>
+      <a href="https://github.com/nikhilbisen25/microservices-project">Code &rarr;</a>
+    </div>
+    <div class="card">
+      <h3>Spring Security with JPA</h3>
+      <div class="tags"><span class="tag">Spring Boot</span><span class="tag">Spring Security</span><span class="tag">Spring Data JPA</span><span class="tag">PostgreSQL</span></div>
+      <ul>
+        <li>Database-backed authentication: a custom UserDetailsService, password encoding and a SecurityFilterChain configuration.</li>
+        <li>A layered controller &rarr; service &rarr; repository sample alongside it.</li>
+      </ul>
+      <a href="https://github.com/nikhilbisen25/security">Code &rarr;</a>
+    </div>
+    <div class="card">
+      <h3>Bisen Enterprise: commerce platform + AI catalog pipeline</h3>
+      <div class="tags"><span class="tag">React</span><span class="tag">Node.js / Express</span><span class="tag">MongoDB</span><span class="tag">Redis</span><span class="tag">JWT</span><span class="tag">Razorpay</span><span class="tag">AWS S3</span><span class="tag">Python</span><span class="tag">YOLOv8</span><span class="tag">Gemini</span><span class="tag">Docker</span></div>
+      <ul>
+        <li>A storefront with JWT auth, cart, wishlist and orders, plus Razorpay payments with signature verification.</li>
+        <li>A Python pipeline (pdf2image, YOLOv8, Gemini) turns supplier PDF catalogs into product listings. Images go to S3, and Redis caches reads.</li>
+      </ul>
+      <a href="https://github.com/nikhilbisen25/BisenEnterprise">Code &rarr;</a>
+    </div>
+    <div class="card">
+      <h3>AnomAI: telemetry anomaly detection (hackathon)</h3>
+      <div class="tags"><span class="tag">FastAPI</span><span class="tag">DuckDB</span><span class="tag">scikit-learn</span><span class="tag">Next.js</span><span class="tag">Terraform</span><span class="tag">GCP</span></div>
+      <ul>
+        <li>An IsolationForest model flags anomalies in multi-channel marketing telemetry, shown on a Next.js dashboard.</li>
+        <li>GCP infrastructure as code with Terraform. Secrets stay in Secret Manager, outside the code.</li>
+      </ul>
+      <a href="https://github.com/nikhilbisen25/anomai-hackathon">Code &rarr;</a>
+    </div>
+    <div class="card">
+      <h3>AnimatedAgent: AI code explainer</h3>
+      <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Motion Canvas</span><span class="tag">FastAPI</span><span class="tag">LLM API</span></div>
+      <ul>
+        <li>Turns a code snippet into an animated, step-by-step explainer video.</li>
+        <li>A "doubt" hook lets the viewer ask for a deeper breakdown of one line, which is then re-rendered with more steps.</li>
+      </ul>
+      <a href="https://github.com/nikhilbisen25/AnimatedAgent">Code &rarr;</a>
+    </div>
+  </div>
+</div></section>
 
-    <!-- HERO SECTION -->
-    <section id="hero" class="hero-wrapper">
-        <div class="hero-content">
-            <h1 class="hero-title">Hello, I'm <span class="highlight">Nikhil Bisen</span></h1>
-            <h2 class="text-2xl text-emerald-400 mb-4 font-light">Senior Software Engineer | Full-Stack | AI Automation</h2>
-            <p class="hero-desc">
-                4.5+ years building scalable, production-grade systems using React, Node.js, and Python. 
-                Expert in cloud-native architecture, backend performance, and AI-driven pipelines.
-            </p>
-            <div>
-                <a href="#experience" class="btn btn-primary">View Experience</a>
-                <a href="#projects" class="btn btn-outline">My Projects</a>
-            </div>
-        </div>
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><b>Languages</b>Java 17/21 (Core Java, Collections, Multithreading), JavaScript (ES6+), TypeScript, SQL</div>
+    <div><b>Backend</b>Spring Boot, Spring MVC, Spring Security (OAuth2/JWT), Spring Data JPA, Hibernate, REST APIs, Microservices</div>
+    <div><b>Frontend</b>React.js, Redux Toolkit, HTML5, CSS3</div>
+    <div><b>Data</b>PostgreSQL, MySQL, Redis</div>
+    <div><b>Cloud &amp; DevOps</b>AWS (EC2, S3, Lambda), GCP, Docker, GitHub Actions, CI/CD</div>
+    <div><b>Practices</b>JUnit 5, Mockito, TDD, design patterns, LLD, code review, Agile/Scrum</div>
+  </div>
+</div></section>
 
-        <!-- INTERACTIVE WHEEL -->
-        <div class="orbit-section" id="orbitSection">
-            <div class="ecosystem-container">
-                <div class="frog-orbit-wrapper"><div class="frog-actor"><div class="frog-icon"><i class="fas fa-frog"></i></div></div></div>
-                <div class="flies-swarm"><div class="fly fly-1"></div><div class="fly fly-2"></div></div>
-            </div>
+<section id="education"><div class="wrap">
+  <h2>Education</h2>
+  <div class="grid">
+    <div class="card"><h3>PG Diploma in Advanced Computing (PG-DAC)</h3><div class="meta">CDAC ACTS, Pune &middot; Sep 2020 &ndash; Apr 2021</div></div>
+    <div class="card"><h3>B.E., Civil Engineering</h3><div class="meta">Shri Ramdeobaba College of Engineering &amp; Management (RCOEM), Nagpur &middot; 2014 &ndash; 2018</div></div>
+  </div>
+</div></section>
 
-            <div class="wheel-container" id="wheel">
-                <svg class="sectors-svg" id="sectorsSvg" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg"></svg>
-                <div class="orbit-ring ring-1"></div><div class="orbit-ring ring-2"></div><div class="orbit-ring ring-3"></div>
-                <div class="wheel-spoke" style="transform: rotate(0deg)"></div><div class="wheel-spoke" style="transform: rotate(60deg)"></div>
-                <div class="wheel-spoke" style="transform: rotate(120deg)"></div><div class="wheel-spoke" style="transform: rotate(180deg)"></div><div class="wheel-spoke" style="transform: rotate(240deg)"></div><div class="wheel-spoke" style="transform: rotate(300deg)"></div>
+<section id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p class="lead">Open to Java full-stack and backend roles: on-site or hybrid in Pune, or remote. Message me on <a href="https://www.linkedin.com/in/nikhil-bisen-4a2b17169">LinkedIn</a>.</p>
+</div></section>
 
-                <!-- Mapped to Core Skills -->
-                <div class="tech-bubble-wrapper" style="transform: rotate(0deg) translate(250px) rotate(0deg)">
-                    <div class="tech-bubble bubble-lg" title="React.js"><i class="fab fa-react"></i></div>
-                </div>
-                <div class="tech-bubble-wrapper" style="transform: rotate(60deg) translate(160px) rotate(-60deg)">
-                    <div class="tech-bubble bubble-md" title="Node.js"><i class="fab fa-node-js"></i></div>
-                </div>
-                <div class="tech-bubble-wrapper" style="transform: rotate(120deg) translate(250px) rotate(-120deg)">
-                    <div class="tech-bubble bubble-lg" title="Python / AI"><i class="fab fa-python"></i></div>
-                </div>
-                <div class="tech-bubble-wrapper" style="transform: rotate(180deg) translate(300px) rotate(-180deg)">
-                    <div class="tech-bubble bubble-sm" title="Cloud / GCP"><i class="fas fa-cloud"></i></div>
-                </div>
-                <div class="tech-bubble-wrapper" style="transform: rotate(240deg) translate(200px) rotate(-240deg)">
-                    <div class="tech-bubble bubble-md" title="Database"><i class="fas fa-database"></i></div>
-                </div>
-                <div class="tech-bubble-wrapper" style="transform: rotate(300deg) translate(280px) rotate(-300deg)">
-                    <div class="tech-bubble bubble-sm" title="DevOps"><i class="fas fa-cogs"></i></div>
-                </div>
-            </div>
-
-            <div class="core-container">
-                <div class="core-bubble" id="coreBubble">
-                    <div class="core-text-layer">
-                        NIKHIL BISEN ENGINEER FULLSTACK MERN PYTHON AI GCP REDIS NODEJS REACT MONGODB NIKHIL BISEN ENGINEER
-                    </div>
-                    <div class="core-dot"></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- EXPERIENCE SECTION -->
-    <section id="experience">
-        <div class="container">
-            <h2 class="section-title">Professional Experience</h2>
-            <p class="section-subtitle">A track record of delivering high-performance, scalable solutions for global clients.</p>
-            
-            <div class="experience-timeline">
-                <div class="exp-item">
-                    <div class="exp-card">
-                        <h3 class="exp-role">Senior Software Engineer</h3>
-                        <div class="exp-company">Cybage Software (Client: Fortune-500 Tech Co)</div>
-                        <span class="exp-date">July 2021 – Present</span>
-                        <ul class="exp-list">
-                            <li>Led <strong>frontend architecture</strong> for internal analytics dashboards used by global browser engineering teams, improving usability by ~20%.</li>
-                            <li>Built scalable <strong>cloud-native applications</strong> using React.js, Node.js, and Google Cloud Platform (App Engine).</li>
-                            <li>Optimized <strong>CI/CD pipelines (Kokoro)</strong>, automating build/test workflows and reducing release effort by 25%.</li>
-                            <li>Enforced <strong>Test-Driven Development (TDD)</strong> using Jest, Karma, and PyTest for near-complete test coverage.</li>
-                            <li>Collaborated with cross-functional teams to translate complex requirements into modular, reusable components.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FEATURED PROJECTS -->
-    <section id="projects">
-        <div class="container">
-            <h2 class="section-title">Featured Work</h2>
-            <div class="cards-grid">
-                
-                <!-- Bisen Enterprise (From Resume) -->
-                <div class="project-card" style="border-color: var(--energy-color);">
-                    <h3>Bisen Enterprise Platform</h3>
-                    <div class="tech-stack-inline">React • Node.js • YOLOv8 • Redis • Python</div>
-                    <p>
-                        A scalable E-Commerce platform with AI-driven automation. 
-                        Built a Python pipeline to ingest corrupted catalogs, used <strong>YOLOv8</strong> for product image detection, 
-                        and implemented <strong>Redis caching</strong> to reduce API latency to <20ms.
-                    </p>
-                    <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
-                        <a href="https://github.com/nikhilvikram/BisenEnterprise" target="_blank" class="btn btn-outline" style="text-align:center; font-size: 0.9rem; padding: 10px 20px;">
-                            <i class="fab fa-github"></i> GitHub
-                        </a>
-                        <a href="https://bisenenterprise.com/" target="_blank" class="btn btn-primary" style="text-align:center; font-size: 0.9rem; padding: 10px 20px;">
-                            <i class="fas fa-external-link-alt"></i> Live Demo
-                        </a>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <h3>Chrome Analytics Dashboards</h3>
-                    <div class="tech-stack-inline">React • Node.js • GCP • D3.js</div>
-                    <p>
-                        Led full-stack development for high-traffic internal dashboards. Integrated multiple backend APIs 
-                        and improved data visualization performance for global engineering teams.
-                    </p>
-                </div>
-
-                <div class="project-card">
-                    <h3>Secure Password Manager</h3>
-                    <div class="tech-stack-inline">Angular-like • GCP • Security</div>
-                    <p>
-                        Contributed to a Google Open Source project. Implemented secure authentication, RBAC, 
-                        and encrypted storage following strict security standards.
-                    </p>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- ABOUT / EDUCATION -->
-    <section id="about">
-        <div class="container">
-            <h2 class="section-title">About & Education</h2>
-            <div class="exp-card" style="display: flex; gap: 40px; align-items: center; flex-wrap: wrap;">
-                <div style="flex: 1; min-width: 300px;">
-                    <p class="lead" style="color:white">
-                        I am a Senior Software Engineer focused on backend performance, system design, and automation.
-                        I thrive in building cloud-native enterprise applications and exploring AI-driven pipelines.
-                    </p>
-                    <div style="margin-top: 20px;">
-                        <h4 style="color: var(--energy-color); margin-bottom: 10px;">Education</h4>
-                        <ul style="list-style: none; padding: 0; color: #94a3b8;">
-                            <li style="margin-bottom: 8px;">🎓 <strong>PG Diploma — Advanced Computing</strong><br>C-DAC, Pune</li>
-                            <li>🎓 <strong>Bachelor of Engineering</strong><br>Ramdeobaba College of Engineering, Nagpur</li>
-                        </ul>
-                    </div>
-                </div>
-                <!-- Core Skills Tags -->
-                <div style="flex: 1; min-width: 300px;">
-                    <h4 style="color: white; margin-bottom: 15px;">Technical Arsenal</h4>
-                    <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-                        <span style="background:rgba(255,255,255,0.1); padding:6px 12px; border-radius:6px; color:#a3e635;">React.js</span>
-                        <span style="background:rgba(255,255,255,0.1); padding:6px 12px; border-radius:6px; color:#a3e635;">Node.js / Express</span>
-                        <span style="background:rgba(255,255,255,0.1); padding:6px 12px; border-radius:6px; color:#a3e635;">Python</span>
-                        <span style="background:rgba(255,255,255,0.1); padding:6px 12px; border-radius:6px; color:#a3e635;">MongoDB / Redis</span>
-                        <span style="background:rgba(255,255,255,0.1); padding:6px 12px; border-radius:6px; color:#a3e635;">GCP / App Engine</span>
-                        <span style="background:rgba(255,255,255,0.1); padding:6px 12px; border-radius:6px; color:#a3e635;">Docker / CI/CD</span>
-                        <span style="background:rgba(255,255,255,0.1); padding:6px 12px; border-radius:6px; color:#a3e635;">YOLOv8 / OpenCV</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="contact-wrapper">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <div class="contact-grid">
-                <form id="contactForm" class="exp-card">
-                    <input type="text" name="name" placeholder="Your Name" class="glass-input" required>
-                    <input type="email" name="email" placeholder="Your Email" class="glass-input" required>
-                    <textarea name="message" rows="5" placeholder="Your Message" class="glass-input" required></textarea>
-                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
-                </form>
-
-                <div class="exp-card">
-                    <div style="margin-bottom: 20px; color: #cbd5e1; display:flex; align-items:center; gap:12px;">
-                        <i class="fas fa-envelope" style="color:var(--energy-color)"></i> nikhilbisen25@gmail.com
-                    </div>
-                    <div style="margin-bottom: 20px; color: #cbd5e1; display:flex; align-items:center; gap:12px;">
-                        <i class="fas fa-phone" style="color:var(--energy-color)"></i> +91 9767853662
-                    </div>
-                    <div style="margin-bottom: 20px; color: #cbd5e1; display:flex; align-items:center; gap:12px;">
-                        <i class="fab fa-linkedin" style="color:var(--energy-color)"></i> 
-                        <a href="https://linkedin.com/in/nikhil-bisen-4a2b17169" target="_blank" style="color:white; text-decoration:underline;">LinkedIn Profile</a>
-                    </div>
-                    <div style="color: #cbd5e1; display:flex; align-items:center; gap:12px;">
-                        <i class="fab fa-github" style="color:var(--energy-color)"></i> 
-                        <a href="https://github.com/nikhilvikram" target="_blank" style="color:white; text-decoration:underline;">GitHub Profile</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer style="background:#010f0c; padding:40px 0; text-align:center; color:#64748b; border-top:1px solid rgba(255,255,255,0.1);">
-        <p>&copy; 2025 Nikhil Bisen. Built with Cloud Native Tech.</p>
-    </footer>
-    <script src="script.js"></script>
-  </body>
+<footer><div class="wrap">&copy; 2026 Nikhil Bisen &middot; Hand-written HTML/CSS, hosted on GitHub Pages.</div></footer>
+</body>
 </html>
