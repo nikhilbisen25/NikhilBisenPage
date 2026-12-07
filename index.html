@@ -6,7 +6,7 @@
 <title>Nikhil Bisen | Software Engineer, Java Full Stack</title>
 <meta name="description" content="Nikhil Bisen: Software Engineer with 5 years building Java 17/21, Spring Boot microservices and React.js applications. Immediate joiner, Pune / Remote.">
 <meta property="og:title" content="Nikhil Bisen | Software Engineer, Java Full Stack">
-<meta property="og:description" content="5 years of Java, Spring Boot, Microservices and React.js. Immediate joiner (LWD 7 Jan 2027). Pune / Remote.">
+<meta property="og:description" content="5 years of Java, Spring Boot, Microservices and React.js. Immediate joiner. Pune / Remote.">
 <meta property="og:type" content="website">
 <style>
   :root{--bg:#0d1b2a;--panel:#13263b;--line:#24405e;--ink:#e8eef5;--muted:#9fb3c8;--accent:#5fb3ff;--ok:#7fe0a4}
@@ -50,7 +50,7 @@
   <h1>Hi, I'm Nikhil Bisen.</h1>
   <p class="role">Software Engineer &middot; Java Full Stack</p>
   <p class="lead">I build full-stack applications with Java 17/21, Spring Boot and React.js. For 5 years I've worked on a Fortune-500 technology client's browser-analytics platform at Cybage Software, Pune: microservices, secure REST APIs, the data layer and the dashboards on top.</p>
-  <span class="avail">Immediate joiner &middot; LWD 7 Jan 2027 &middot; Pune / Remote</span>
+  <span class="avail">Immediate joiner &middot; Pune / Remote</span>
   <div class="cta">
     <a class="btn solid" href="https://www.linkedin.com/in/nikhil-bisen-4a2b17169">LinkedIn</a>
     <a class="btn" href="https://github.com/nikhilbisen25">GitHub</a>
@@ -89,11 +89,12 @@
       <a href="https://github.com/nikhilbisen25/TaskManager">Code &rarr;</a>
     </div>
     <div class="card">
-      <h3>Spring Boot Microservices Platform</h3>
-      <div class="tags"><span class="tag">Spring Boot</span><span class="tag">Spring Cloud</span><span class="tag">Eureka</span><span class="tag">WebClient</span><span class="tag">JPA</span><span class="tag">PostgreSQL</span><span class="tag">Docker Compose</span></div>
+      <h3>Event-Driven Order Platform: microservices on Apache Kafka</h3>
+      <div class="tags"><span class="tag">Spring Boot</span><span class="tag">Spring Cloud</span><span class="tag">Apache Kafka</span><span class="tag">Spring Kafka</span><span class="tag">Eureka</span><span class="tag">WebClient</span><span class="tag">JPA</span><span class="tag">PostgreSQL</span><span class="tag">Docker Compose</span></div>
       <ul>
-        <li>Order and inventory services registered with a Eureka discovery server; the order service calls inventory through WebClient.</li>
-        <li>Database per service on PostgreSQL. The Docker Compose stack also brings up Kafka and Zookeeper for event-driven work.</li>
+        <li>The order service publishes an OrderPlaced event to Kafka only after its DB transaction commits, keyed by product so each product's events stay in order across 3 partitions.</li>
+        <li>The inventory service consumes it idempotently (a processed-events table in the same transaction), retries transient failures and sends permanent ones and malformed messages to a dead-letter topic.</li>
+        <li>Integration tests on an embedded Kafka broker; Eureka discovery, WebClient and a PostgreSQL database per service.</li>
       </ul>
       <a href="https://github.com/nikhilbisen25/microservices-project">Code &rarr;</a>
     </div>
@@ -116,10 +117,11 @@
       <a href="https://github.com/nikhilbisen25/BisenEnterprise">Code &rarr;</a>
     </div>
     <div class="card">
-      <h3>AnomAI: telemetry anomaly detection (hackathon)</h3>
-      <div class="tags"><span class="tag">FastAPI</span><span class="tag">DuckDB</span><span class="tag">scikit-learn</span><span class="tag">Next.js</span><span class="tag">Terraform</span><span class="tag">GCP</span></div>
+      <h3>AnomAI: multi-agent anomaly detection (hackathon)</h3>
+      <div class="tags"><span class="tag">Google ADK</span><span class="tag">Gemini (Vertex AI)</span><span class="tag">FastAPI</span><span class="tag">DuckDB</span><span class="tag">scikit-learn</span><span class="tag">Next.js</span><span class="tag">Terraform</span><span class="tag">GCP</span></div>
       <ul>
-        <li>An IsolationForest model flags anomalies in multi-channel marketing telemetry, shown on a Next.js dashboard.</li>
+        <li>A 5-agent pipeline (ingestion &rarr; ML detection &rarr; diagnostics &rarr; remediation &rarr; governance) with logged hand-offs; three agents run on Google ADK, with actions registered as ADK FunctionTools.</li>
+        <li>An IsolationForest model flags anomalies in multi-channel marketing telemetry; Gemini on Vertex AI writes the incident narratives, shown on a Next.js dashboard.</li>
         <li>GCP infrastructure as code with Terraform. Secrets stay in Secret Manager, outside the code.</li>
       </ul>
       <a href="https://github.com/nikhilbisen25/anomai-hackathon">Code &rarr;</a>
